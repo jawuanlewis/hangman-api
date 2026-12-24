@@ -16,7 +16,7 @@ Backend API for my own personal, web-based version of the game **_Hangman_**. Th
 
 ## 💻 Tech Stack
 
-- **Runtime:** Node.js (>=20.0.0)
+- **Runtime:** Node.js (>=22.24.0)
 - **Framework:** Express 5
 - **Database:** MongoDB
 - **Authentication:** JSON Web Tokens (JWT)
@@ -167,7 +167,7 @@ Authorization: Bearer <jwt>
 
 ### Prerequisites
 
-- **Node.js** (>=20.0.0)
+- **Node.js** (>=22.24.0)
 - **pnpm** — install via `npm install -g pnpm`
 - **MongoDB** instance (local or [Atlas](https://www.mongodb.com/atlas)) with a seeded words collection
 
