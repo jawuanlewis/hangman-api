@@ -4,7 +4,7 @@ REST API backend for a Hangman word-guessing game.
 
 ## Stack
 
-- **Runtime:** Node.js >=20, Express 5.x
+- **Runtime:** Node.js >=22.24.0, Express 5.x
 - **Database:** MongoDB (native driver)
 - **Auth:** JWT (stateless; token carries `gameId`, no user accounts)
 - **Validation:** Zod
@@ -83,3 +83,4 @@ pnpm format     # fix formatting
 - Word matching is case-insensitive; spaces, hyphens, and punctuation are pre-revealed
 - CORS origins are loaded from env vars; undefined values are filtered out
 - Rate limiters are replaced with `noOpLimiter` in test environment
+- `pnpm-lock.yaml` is Prettier-formatted — run `pnpm format` after any `pnpm add`/`update`, or `pnpm lint` fails and the diff balloons
