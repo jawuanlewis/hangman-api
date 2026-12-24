@@ -1,4 +1,4 @@
-import rateLimit from 'express-rate-limit';
+import { rateLimit } from 'express-rate-limit';
 
 // Disable rate limiting in test environment
 const isTestMode = process.env.NODE_ENV === 'test';
